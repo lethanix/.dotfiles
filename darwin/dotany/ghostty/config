@@ -1,9 +1,8 @@
-# theme = light:Catppuccin Frappe,dark:Catppuccin Mocha
-theme = light:Catppuccin Frappe,dark:TokyoNight Night
+theme = light:Ayu Light,dark:Ayu
 
-# font-family = JetBrainsMono Nerd Font
-font-family = SpaceMono Nerd Font
-font-size = 14
+font-family = JetBrainsMono Nerd Font
+# font-family = SpaceMono Nerd Font
+font-size = 13
 
 # Key-remap of hyperkey (super+ctrl+shift+alt)
 # Tmux: super+ctrl+shift+alt+a -> ctrl+a
