@@ -23,13 +23,14 @@
       # k9s
       devcontainer
       secretspec
-      devenv
+      # devenv
       pyenv
       yarn
       fnm
       # nodejs
 
       # Utilities
+      pangolin-cli
       ghostty-bin
       starship
       tealdeer
@@ -39,7 +40,7 @@
       ffmpeg
       bottom
       rustup
-      claude-agent-acp
+      # claude-agent-acp
 
       tmux
       glow
@@ -68,6 +69,8 @@
     ]) ++ (with pkgs-stable; [
       # All these come from stable
       # python310
+      typst
+      atkinson-hyperlegible
       
     ]);
   };
