@@ -3,7 +3,7 @@ local o = vim.o
 local cmd = vim.cmd -- to execute Vim commands e.g. cmd('pwd')
 local g = vim.g     -- a table to access global variables
 
-local theme = "tokyonight"
+local theme = "ayu"
 local themes = {
     -- gh = "github",
     -- duck = "spaceduck",
@@ -230,8 +230,9 @@ elseif "fox" == themes[theme] then
 elseif "cal" == themes[theme] then
     require('calvera').set()
 elseif "ayu" == themes[theme] then
-    cmd [[let ayucolor = "mirage"]]
-    cmd [[colorscheme ayu]]
+    o.background = "dark"
+    require('ayu').setup({ mirage = false })
+    cmd [[colorscheme ayu-dark]]
 elseif "night-owl" == themes[theme] then
     cmd [[colorscheme night-owl]]
 elseif "tokyodark" == themes[theme] then

@@ -1,6 +1,7 @@
 return {
     -- Color schemes
     { "catppuccin/nvim",                             name = "catppuccin",                                                                                                                   priority = 1000 },
+    { "Shatur/neovim-ayu" },
     { 'marko-cerovac/material.nvim' },
     {
       "folke/tokyonight.nvim",
